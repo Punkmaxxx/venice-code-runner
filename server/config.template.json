@@ -1,0 +1,8 @@
+{
+  "bridge_token": "CHANGE_ME",
+  "project_dir": "/home/you/your-project",
+  "model": "your-model-name",
+  "base_url": "http://127.0.0.1:1234/v1",
+  "hermes_bin": "/home/you/.local/bin/hermes",
+  "port": 8766
+}
